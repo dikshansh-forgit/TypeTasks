@@ -6,11 +6,10 @@ export interface Task {
   status: TaskStatus;
 }
 
-let nextId = 1;
-
 export function addTask(tasks: Task[], title: string): Task[] {
+  const nextId = tasks.reduce((max, task) => Math.max(max, task.id), 0) + 1;
   const newTask: Task = {
-    id: nextId++,
+    id: nextId,
     title,
     status: "todo",
   };
