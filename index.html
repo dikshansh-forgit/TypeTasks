@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskPulse — Type-Safe Task Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>TaskPulse</h1>
+      <p class="subtitle">Type-safe task tracker powered by TypeScript</p>
+      <div class="stats" id="stats"></div>
+    </header>
+
+    <form class="add-form" id="task-form">
+      <input
+        id="title"
+        type="text"
+        placeholder="What needs to get done?"
+        autocomplete="off"
+        required
+      />
+      <button id="add" type="submit">Add Task</button>
+    </form>
+
+    <div class="chips" id="chips" role="tablist" aria-label="Filter tasks"></div>
+
+    <ul class="task-list" id="list"></ul>
+    <p class="empty-state" id="empty-state">No tasks in this view yet.</p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
