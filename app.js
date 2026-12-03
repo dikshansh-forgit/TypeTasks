@@ -58,7 +58,7 @@ function renderTaskRow(task) {
         const advanceBtn = document.createElement("button");
         advanceBtn.type = "button";
         advanceBtn.className = "action-btn";
-        advanceBtn.textContent = "Advance ?";
+        advanceBtn.textContent = "Advance";
         advanceBtn.onclick = () => {
             tasks = advanceTask(tasks, task.id);
             render();
@@ -66,7 +66,7 @@ function renderTaskRow(task) {
         const doneBtn = document.createElement("button");
         doneBtn.type = "button";
         doneBtn.className = "action-btn";
-        doneBtn.textContent = "?";
+        doneBtn.textContent = "Done";
         doneBtn.title = "Mark done";
         doneBtn.onclick = () => {
             tasks = completeTask(tasks, task.id);
@@ -77,7 +77,7 @@ function renderTaskRow(task) {
     const delBtn = document.createElement("button");
     delBtn.type = "button";
     delBtn.className = "action-btn delete-btn";
-    delBtn.textContent = "?";
+    delBtn.textContent = "Delete";
     delBtn.title = "Delete task";
     delBtn.onclick = () => {
         tasks = deleteTask(tasks, task.id);
